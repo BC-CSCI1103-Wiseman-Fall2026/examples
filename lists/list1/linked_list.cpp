@@ -12,7 +12,7 @@ linked_list::linked_list() {
     head = NULL;
 }
 
-void linked_list::add_to_front(int datum) {
+void linked_list::insert_at_front(int datum) {
     // make the new node
     node *new_node = new node(datum);
 

@@ -4,11 +4,11 @@ using namespace std;
 
 int main() {
     linked_list list;
-    list.add_to_front(1);
+    list.insert_at_front(1);
     cout << list << endl;
 
-    list.add_to_front(2);
-    list.add_to_front(3);
+    list.insert_at_front(2);
+    list.insert_at_front(3);
     cout << list << endl;
     return 0;
 }

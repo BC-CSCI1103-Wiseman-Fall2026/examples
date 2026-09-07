@@ -18,7 +18,7 @@ private:
 
 public:
     linked_list();
-    void add_to_front(int datum);
+    void insert_at_front(int datum);
     string to_str();
 };
 
